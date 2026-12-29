@@ -49,7 +49,9 @@ index.html     Contenu et structure de la page (une seule page, sections ancrée
 styles.css     Système de design (variables de thème clair/sombre, mise en page, responsive)
 script.js      Bascule de thème, navigation mobile, scroll-spy, calcul de la ligne de carrière
 image0.png     Photo de profil
-Raed.pdf       CV téléchargeable
+Raed.pdf       CV téléchargeable (français)
+Raed-EN.pdf    CV téléchargeable (anglais)
+en/index.html  Version anglaise de la page
 assets/        Favicon, image de partage (og-image), captures d'écran (screenshots/)
 ```
 
