@@ -31,6 +31,22 @@
 <meta name="twitter:description" content="Portfolio professionnel de Raed Jenhani, spécialisé en modélisation BIM des réseaux CVC, plomberie, protection incendie et ventilation.">
 <meta name="twitter:image" content="https://raedjenhani.github.io/cv/assets/og-image.png">
 <meta name="twitter:image:alt" content="Portfolio de Raed Jenhani, ingénieur fluides et BIM MEP">
+<script>
+/* Toujours ouvrir et recharger la page en haut. */
+(function(){
+  try{
+    var nav=performance.getEntriesByType("navigation")[0];
+    if(nav && nav.type==="back_forward") return;
+    if("scrollRestoration" in history) history.scrollRestoration="manual";
+    if(location.hash) history.replaceState(null,"",location.pathname+location.search);
+    var moved=false;
+    ["touchstart","wheel","keydown","mousedown"].forEach(function(e){ addEventListener(e,function(){ moved=true; },{once:true,passive:true}); });
+    addEventListener("load",function(){
+      if(!moved) window.scrollTo({top:0,left:0,behavior:"instant"});
+    });
+  }catch(e){}
+})();
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
