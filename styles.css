@@ -495,3 +495,50 @@ main section, .site-footer{
   .bar-label{ font-size:.68rem; }
   .bar-level{ font-size:.58rem; }
 }
+
+/* ==========================================================================
+   Language switch (FR / EN)
+   ========================================================================== */
+.lang-switch{
+  display:flex; border:1px solid var(--line-strong); border-radius: var(--radius); overflow:hidden;
+  font-family: var(--font-mono); font-size:.72rem; letter-spacing:.04em; line-height:1;
+}
+.lang-switch > *{ padding:8px 9px; text-decoration:none; color:var(--text-soft); }
+.lang-switch > * + *{ border-left:1px solid var(--line-strong); }
+.lang-switch .is-active{ background: var(--blue); color:#fff; font-weight:600; }
+.lang-switch a:hover{ color: var(--blue); }
+.nav-links a, .brand{ white-space:nowrap; }
+.topbar .switch-label{ display:none; }
+.topbar .wrap{ gap:20px; }
+.nav-links{ gap:18px; }
+.nav-links a{ font-size:.74rem; }
+.nav-right{ gap:14px; }
+.legend-list b{ white-space:nowrap; }
+html[lang="en"] .bar-level{ letter-spacing:0; overflow:visible; }
+@media (min-width: 721px) and (max-width: 1080px){
+  .brand .brand-sub{ display:none; }
+  .nav-links{ gap:12px; }
+  .nav-links a{ font-size:.66rem; letter-spacing:0; }
+}
+@media (max-width: 720px){
+  .nav-links{ gap:0; }
+  .topbar .wrap{ gap:10px; }
+  .brand .brand-sub{ display:none; }
+}
+@media (min-width: 721px) and (max-width: 880px){
+  .nav-links{
+    position:fixed; inset: 64px 0 auto 0; background: var(--surface);
+    flex-direction:column; align-items:flex-start; gap:0; padding: 8px 28px 20px;
+    border-bottom:1px solid var(--line); transform: translateY(-8px); opacity:0; pointer-events:none;
+    transition: opacity .18s ease, transform .18s ease;
+  }
+  .nav-links.is-open{ opacity:1; transform:none; pointer-events:auto; }
+  .nav-links li{ width:100%; }
+  .nav-links a{ display:block; padding:12px 0; border-bottom:1px solid var(--line); width:100%; font-size:.78rem; }
+  .nav-toggle{ display:flex; }
+}
+@media (max-width: 420px){
+  .topbar .wrap{ padding:0 16px; }
+  .brand svg{ display:none; }
+  .nav-right{ gap:8px; }
+}

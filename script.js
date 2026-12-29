@@ -81,11 +81,12 @@
         function toM(s) { var p = s.split("-"); return (+p[0]) * 12 + (+p[1] - 1); }
         function endM(el) { return el.getAttribute("data-end") ? toM(el.getAttribute("data-end")) : nowM; }
         function pct(m) { return ((m - startM) / (nowM - startM) * 100).toFixed(2) + "%"; }
+        var isEn = document.documentElement.lang === "en";
         function duration(months) {
           var m = Math.round(months), y = Math.floor(m / 12), r = m % 12, out = [];
-          if (m < 1) return "< 1 mois";
-          if (y) out.push(y + (y > 1 ? " ans" : " an"));
-          if (r) out.push(r + " mois");
+          if (m < 1) return isEn ? "< 1 month" : "< 1 mois";
+          if (y) out.push(y + (isEn ? (y > 1 ? " years" : " year") : (y > 1 ? " ans" : " an")));
+          if (r) out.push(r + (isEn ? (r > 1 ? " months" : " month") : " mois"));
           return out.join(" ");
         }
 
