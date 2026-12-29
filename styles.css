@@ -585,3 +585,4 @@ html[lang="en"] .bar-level{ letter-spacing:0; overflow:visible; }
   .contact-links{ flex-direction:column; }
   .contact-links a{ text-align:center; }
 }
+#contact{ scroll-margin-top:36px; }
