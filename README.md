@@ -1,6 +1,6 @@
-# Jenhani Raed — Portfolio
+# Raed Jenhani — Portfolio
 
-Site portfolio one-page pour **Jenhani Raed**, ingénieur en génie énergétique
+Site portfolio one-page pour **Raed Jenhani**, ingénieur en génie énergétique
 spécialisé en modélisation BIM des réseaux CVC, plomberie, protection incendie
 et ventilation.
 
